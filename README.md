@@ -2,11 +2,16 @@
 
 Официальные APK-сборки **VPN Hybrid** для Android 8.0–15 (arm64-v8a). Приложение само проверяет этот репозиторий и предлагает обновиться.
 
-**Последняя версия: v1.6.5**
-- Скачать: [последний релиз (Releases → Latest)](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/latest) → `VPN_Hybrid_1.6.5_release.apk`
-- Прямая ссылка: [VPN_Hybrid_1.6.5_release.apk](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/download/v1.6.5/VPN_Hybrid_1.6.5_release.apk) · [страница релиза v1.6.5](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/tag/v1.6.5)
+**Последняя версия: v1.6.6**
+- Скачать: [последний релиз (Releases → Latest)](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/latest) → `VPN_Hybrid_1.6.6_release.apk`
+- Прямая ссылка: [VPN_Hybrid_1.6.6_release.apk](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/download/v1.6.6/VPN_Hybrid_1.6.6_release.apk) · [страница релиза v1.6.6](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/tag/v1.6.6)
 
-## Возможности v1.6.5
+## Что нового в v1.6.6
+
+- Исправлен вылет при запуске, который был в 1.6.5: обновление подписок при старте больше не может уронить приложение.
+- Кнопки «Обновить» на подписках и «Обновить все подписки» остались.
+
+## Возможности
 
 - **Обновление подписок:** кнопка «Обновить» на каждой подписке и «Обновить все подписки» (вкладка «Серверы» и «Настройки»), автообновление при открытии приложения.
 - **11 протоколов:** VLESS (REALITY, TLS, WS, gRPC, HTTPUpgrade, XHTTP), VMess, Trojan, Shadowsocks (включая SS-2022), Hysteria2 и Hysteria v1, TUIC v5, WireGuard, AnyTLS, SOCKS5 и HTTP(S)-прокси.
@@ -19,7 +24,7 @@
 
 ## Проверка файла
 
-- SHA-256 `VPN_Hybrid_1.6.5_release.apk`: `486b953e095d458691436ddf784d783ddf3979443ee91fa927bac33ec05b4b42`
+- SHA-256 `VPN_Hybrid_1.6.6_release.apk`: `61f4b7dd0cb99c0eaa6c780cb6650379d7da46d90e5899b0b6851c4b906db104`
 - Сертификат подписи (SHA-256): `4da30ca5b688f1795d6ada2587d0c20dc025f127409e3d014f6ee6e6381544ad`
 - Манифест обновлений: [update.json](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/latest/download/update.json)
 - Для обновлений есть зеркало на GitFlic: если GitHub недоступен, приложение 1.6.3 и новее берёт обновление оттуда.
@@ -28,11 +33,16 @@
 
 Official **VPN Hybrid** APK builds for Android 8.0–15 (arm64-v8a). The app checks this repository itself and offers updates.
 
-**Latest version: v1.6.5**
-- Download: [latest release](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/latest) → `VPN_Hybrid_1.6.5_release.apk`
-- Direct link: [VPN_Hybrid_1.6.5_release.apk](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/download/v1.6.5/VPN_Hybrid_1.6.5_release.apk) · [v1.6.5 release page](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/tag/v1.6.5)
+**Latest version: v1.6.6**
+- Download: [latest release](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/latest) → `VPN_Hybrid_1.6.6_release.apk`
+- Direct link: [VPN_Hybrid_1.6.6_release.apk](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/download/v1.6.6/VPN_Hybrid_1.6.6_release.apk) · [v1.6.6 release page](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/tag/v1.6.6)
 
-## v1.6.5 features
+## What's new in v1.6.6
+
+- Fixed the crash on launch that was in 1.6.5: subscription refresh at startup can no longer crash the app.
+- The "Refresh" buttons on subscriptions and "Refresh all subscriptions" stay.
+
+## Features
 
 - **Subscription refresh:** a "Refresh" button on every subscription and "Refresh all subscriptions" (Servers tab and Settings), automatic refresh when the app opens.
 - **11 protocols:** VLESS (REALITY, TLS, WS, gRPC, HTTPUpgrade, XHTTP), VMess, Trojan, Shadowsocks (including SS-2022), Hysteria2 and Hysteria v1, TUIC v5, WireGuard, AnyTLS, SOCKS5 and HTTP(S) proxies.
@@ -45,7 +55,7 @@ Official **VPN Hybrid** APK builds for Android 8.0–15 (arm64-v8a). The app che
 
 ## File check
 
-- SHA-256 of `VPN_Hybrid_1.6.5_release.apk`: `486b953e095d458691436ddf784d783ddf3979443ee91fa927bac33ec05b4b42`
+- SHA-256 of `VPN_Hybrid_1.6.6_release.apk`: `61f4b7dd0cb99c0eaa6c780cb6650379d7da46d90e5899b0b6851c4b906db104`
 - Signing certificate (SHA-256): `4da30ca5b688f1795d6ada2587d0c20dc025f127409e3d014f6ee6e6381544ad`
 - Update manifest: [update.json](https://github.com/max-vibe-mod/vpn-hybrid-releases/releases/latest/download/update.json)
 - An update mirror on GitFlic exists: if GitHub is unreachable, app 1.6.3 and newer gets the update from there.
